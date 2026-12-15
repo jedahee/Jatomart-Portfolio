@@ -123,7 +123,7 @@ export const load: PageServerLoad = async ({ locals, url }) => {
 	const profileWithUrl = {
 		...profile,
 		avatarUrl:
-			(await getSignedImageUrl(serviceClient, profile.avatar_path, 400, 400)) ?? profileFallback.avatarUrl
+			(await getSignedImageUrl(serviceClient, profile.avatar_path, 1200, 1200)) ?? profileFallback.avatarUrl
 	};
 	// The home page shows at most four projects per category; only sign the covers that are actually rendered.
 	const perCategory = new Map<string, number>();

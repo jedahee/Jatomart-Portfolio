@@ -32,7 +32,7 @@
 		<aside class="sidebar" class:menu-open={menuOpen}>
 			<div class="sidebar-head">
 				<a href="/" class="admin-brand" aria-label="Back to the public site">
-					<span class="admin-brand-mark" aria-hidden="true">JT</span>
+					<span class="admin-brand-mark" aria-hidden="true"><img src="/images/logo-ja.png" alt="" width="256" height="256" /></span>
 					<span class="admin-brand-text">JATOMART <small>3D ARTIST &amp; RIGGER</small></span>
 				</a>
 				<button class="nav-toggle" type="button" aria-expanded={menuOpen} aria-controls="admin-nav" onclick={() => (menuOpen = !menuOpen)}>
@@ -74,7 +74,8 @@
 	.sidebar { position: sticky; top: 0; display: flex; height: 100vh; flex-direction: column; padding: 1.4rem 1rem 1rem; background: #111110; color: #eeede9; overflow-y: auto; }
 	.sidebar-head { display: flex; align-items: center; gap: .6rem; padding-bottom: 1.1rem; border-bottom: 1px solid rgba(255,255,255,.16); }
 	.admin-brand { display: flex; flex: 1; align-items: center; gap: .9rem; padding: .4rem .45rem; text-decoration: none; }
-	.admin-brand-mark { display:grid; width:3.2rem; height:3.2rem; place-items:center; border:1px solid rgba(255,255,255,.24); background:#191918; font-family:var(--display); font-size:1.55rem; line-height:1; }
+	.admin-brand-mark { display:grid; width:3.2rem; height:3.2rem; place-items:center; border:1px solid rgba(255,255,255,.24); background:#191918; }
+	.admin-brand-mark img { display:block; width:72%; height:72%; object-fit:contain; }
 	.admin-brand-text { font-size: .95rem; font-weight: 800; letter-spacing: .14em; line-height: 1.2; }
 	.admin-brand small { display: block; margin-top: .35rem; color: #c5c3be; font-size: .94rem; font-weight: 600; letter-spacing: .13em; }
 	.nav-toggle { display: none; align-items: center; gap: .5rem; min-height: 2.75rem; padding: 0 .75rem; border: 1px solid rgba(255,255,255,.26); background: #1c1c1a; color: #eeede9; font: inherit; font-size: .82rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }

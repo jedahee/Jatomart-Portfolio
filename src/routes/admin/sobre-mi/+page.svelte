@@ -46,7 +46,7 @@
 		</div>
 		<aside class="aside">
 			<section class="panel"><div class="panel-heading"><span>03</span><h2 class="display">Photography</h2></div>
-				<p class="hint">The available LinkedIn image is 200 × 200 px; it is kept small and never upscaled.</p>
+				<p class="hint">Shown large on the public site: upload a square portrait of at least 1200 × 1200 px.</p>
 				<ImageUpload
 					label="Upload a new image"
 					hint="JPG, PNG, WebP or AVIF, up to 25 MB."

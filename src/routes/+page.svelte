@@ -137,7 +137,7 @@
 <header class="site-header">
 	<div class="header-inner">
 		<a class="brand" href="#home" aria-label="JATOMART, home">
-			<span class="brand-mark" aria-hidden="true">JT</span>
+			<span class="brand-mark" aria-hidden="true"><img src="/images/logo-ja.png" alt="" width="256" height="256" /></span>
 			<span class="brand-wordmark">JATOMART<span class="brand-dot">.</span></span>
 		</a>
 		<nav id="main-nav" class="main-nav" aria-label="Main navigation">
@@ -190,8 +190,8 @@
 					<img
 						src={data.profile.avatarUrl}
 						alt={data.profile.avatar_alt || 'Portrait of José Antonio Tomás Naranjo'}
-						width="200"
-						height="200"
+						width="1200"
+						height="1200"
 						loading="lazy"
 						decoding="async"
 					/>
@@ -376,7 +376,8 @@
 	.site-header { position: sticky; z-index: 10; top: 0; min-height: 5.6rem; border-bottom: 1px solid rgba(255,255,255,.16); background: rgba(10,10,9,.97); backdrop-filter: blur(8px); }
 	.header-inner { display: flex; width: min(100%, 1600px); min-height: 5.6rem; align-items: center; justify-content: space-between; gap: 1.5rem; margin: auto; padding: .85rem var(--gutter); }
 	.brand { display: inline-flex; align-items: center; gap: 1rem; min-width: max-content; color: white; text-decoration: none; }
-	.brand-mark { display: grid; width: 3.2rem; height: 3.2rem; place-items: center; border: 1px solid rgba(255,255,255,.28); background: #161615; color: white; font-family: var(--display); font-size: 1.55rem; line-height: 1; letter-spacing: .04em; }
+	.brand-mark { display: grid; width: 3.2rem; height: 3.2rem; place-items: center; border: 1px solid rgba(255,255,255,.28); background: #161615; }
+	.brand-mark img { display: block; width: 72%; height: 72%; object-fit: contain; }
 	.brand-wordmark { font-family: var(--display); font-size: 2rem; line-height: .9; letter-spacing: .06em; }
 	.brand-dot, .footer-brand span { color: var(--red); }
 	.main-nav { display: flex; align-items: center; gap: clamp(1rem,2vw,2.2rem); }
@@ -424,10 +425,10 @@
 
 	/* About (dark, coherent with site) */
 	.about { padding-block: clamp(5.5rem,10vw,9.5rem); background: #141413; color: var(--paper); border-bottom: 1px solid rgba(255,255,255,.08); }
-	.about-inner { display: grid; grid-template-columns: minmax(240px,.75fr) minmax(0,1.25fr); gap: clamp(3rem,8vw,8rem); align-items: center; }
-	.about-photo { justify-self: center; }
-	.photo-frame { position: relative; width: min(300px, 68vw); aspect-ratio: 1; }
-	.photo-frame img { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(.1) contrast(1.08) brightness(.96); background:#1d1d1b; }
+	.about-inner { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: clamp(3rem,6vw,6rem); align-items: center; }
+	.about-photo { justify-self: stretch; padding-right: 1rem; }
+	.photo-frame { position: relative; width: min(100%, 560px); aspect-ratio: 1; }
+	.photo-frame img { display: block; width: 100%; height: 100%; object-fit: cover; filter: contrast(1.08) brightness(.96); background:#1d1d1b; }
 	.photo-corner { position: absolute; right: -1rem; bottom: -1rem; width: 58%; height: 58%; border-right: 6px solid var(--red); border-bottom: 6px solid var(--red); pointer-events: none; }
 	.photo-caption { display:flex; align-items:center; justify-content:center; gap:.8rem; margin: 1.4rem 0 0; color: #d8d6d0; font-size: .92rem; font-weight: 700; letter-spacing: .14em; text-align: center; }
 	.caption-square { width:.55rem; height:.55rem; background:var(--red); flex:0 0 auto; }
@@ -532,7 +533,7 @@
 		.about-inner, .contact-section { grid-template-columns: 1fr; }
 		.about-inner { gap: 1rem; }
 		.about-photo { justify-self: start; }
-		.photo-frame { width: min(280px, 72vw); }
+		.photo-frame { width: min(480px, calc(100vw - 2 * var(--gutter) - 1rem)); }
 		.photo-caption { margin-top: 2.8rem; justify-content:flex-start; }
 		.tool-row { margin: 1.2rem 0 .5rem; }
 		.about-copy .text-link { margin-top: .2rem; }
@@ -544,7 +545,7 @@
 	}
 	@media (max-width: 640px) {
 		.brand-wordmark { font-size: 1.7rem; }
-		.brand-mark { width: 2.8rem; height: 2.8rem; font-size: 1.35rem; }
+		.brand-mark { width: 2.8rem; height: 2.8rem; }
 		.hero-content { padding-top: 3rem; padding-bottom: 3.2rem; }
 		.hero-kicker { font-size: .9rem; letter-spacing: .12em; gap: .75rem; align-items:flex-start; }
 		.hero-overline { margin-top: 1.8rem; margin-bottom: 1rem; }
