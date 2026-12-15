@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#181817"/><stop offset=".58" stop-color="#10100f"/><stop offset="1" stop-color="#070707"/>
+    </linearGradient>
+    <linearGradient id="form" x1="1040" y1="140" x2="1540" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5a5a58"/><stop offset=".38" stop-color="#292927"/><stop offset="1" stop-color="#111110"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(380 510 -365 272 1350 326)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a8a8a4" stop-opacity=".42"/><stop offset="1" stop-color="#a8a8a4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" stroke="#fff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".09"/>
+    </pattern>
+    <mask id="fade"><rect width="1800" height="900" fill="url(#fade-gradient)"/></mask>
+    <linearGradient id="fade-gradient" x1="500" x2="1500" y1="450" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#000" stop-opacity="0"/><stop offset=".52" stop-color="#000"/><stop offset="1" stop-color="#000"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1800v900H0z"/>
+  <path fill="url(#grid)" d="M0 0h1800v900H0z" mask="url(#fade)"/>
+  <g opacity=".8" stroke="#d23c2e" stroke-width="2">
+    <path d="M1085 95c380 60 616 302 585 584"/>
+    <path d="M1007 148c293 45 483 235 459 455"/>
+    <path d="M978 207c215 33 352 176 334 340"/>
+    <path d="M1262 64v186m-93 93h186"/>
+    <circle cx="1355" cy="343" r="122" stroke-dasharray="3 12"/>
+    <circle cx="1355" cy="343" r="180" stroke-opacity=".45" stroke-dasharray="2 18"/>
+  </g>
+  <path d="M1118 900c-44-128-84-217-98-319-13-93 6-188 53-268 36-61 99-117 181-147 47-18 105-17 153 2 76 29 128 93 147 166 10 38 11 76 8 117-3 32-19 62-14 93 3 19 23 32 42 46 27 19 58 47 53 73-3 20-30 30-58 35 13 24 31 51 24 74-5 18-31 31-63 35-5 40-17 68-43 93H1118Z" fill="url(#form)"/>
+  <path d="M1118 900c-44-128-84-217-98-319-13-93 6-188 53-268 36-61 99-117 181-147 47-18 105-17 153 2 76 29 128 93 147 166 10 38 11 76 8 117-3 32-19 62-14 93 3 19 23 32 42 46 27 19 58 47 53 73-3 20-30 30-58 35 13 24 31 51 24 74-5 18-31 31-63 35-5 40-17 68-43 93H1118Z" fill="url(#light)"/>
+  <path d="M1224 300c56-71 138-102 221-85m-199 117c74-48 165-49 226-14m-207 63c72-17 136-9 189 16m-153 53c57 11 102 36 139 72m-112 13c31 14 54 34 71 60" stroke="#f1f0eb" stroke-opacity=".22" stroke-width="2"/>
+  <g stroke="#f1f0eb" stroke-opacity=".25">
+    <path d="m1151 369 96 17 61-74 101 19 60-67m-330 177 109 1 61-44 105 27 69-22m-322 124 120-17 69 44 92-8 71 40m-306 53 128-28 73 43 84 1 48 53m-270 52 132-33 64 42 84-3 44 44"/>
+    <path d="m1200 266 34 110-28 114 43 112-11 110m94-360 28 85-22 98 37 83-7 119m118-326 12 86-27 79 34 78-14 93"/>
+  </g>
+  <path fill="url(#dots)" d="M960 130h840v770H960z" opacity=".55"/>
+  <path d="M0 150h345" stroke="#d23c2e" stroke-width="8"/>
+  <path d="M0 900h890" stroke="#f0efea" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M0 872h440" stroke="#d23c2e" stroke-width="8"/>
+</svg>
