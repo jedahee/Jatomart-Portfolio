@@ -5,7 +5,7 @@ COPY package.json package-lock.json ./
 RUN npm ci
 
 COPY . .
-RUN npm run check && npm run build
+RUN npx svelte-kit sync && npm run check && npm run build
 
 FROM node:22.17-alpine AS runtime
 ENV NODE_ENV=production \

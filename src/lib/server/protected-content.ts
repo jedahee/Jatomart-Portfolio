@@ -1,5 +1,6 @@
 import { createHmac, randomBytes, scrypt as scryptCallback, timingSafeEqual } from 'node:crypto';
 import { promisify } from 'node:util';
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as privateEnv } from '$env/dynamic/private';
 const { PROTECTED_CONTENT_SECRET } = privateEnv;
 

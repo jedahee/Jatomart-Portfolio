@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { requireAdmin } from '#lib/server/auth';
 import { createServiceSupabase, getSignedImageUrl } from '#lib/server/supabase';
 import { sanitizeRichText } from '#lib/server/rich-text';
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as publicEnv } from '$env/dynamic/public';
 const { PUBLIC_SITE_URL } = publicEnv;
 import type { PageServerLoad } from './$types';

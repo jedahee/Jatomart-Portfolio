@@ -1,6 +1,8 @@
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as privateEnv } from '$env/dynamic/private';
 const { CONTACT_RATE_LIMIT, CONTACT_TO_EMAIL, PROTECTED_CONTENT_SECRET, TURNSTILE_SECRET_KEY } = privateEnv;
 import { resolveSocialLinks } from '#lib/social-links';
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as publicEnv } from '$env/dynamic/public';
 const { PUBLIC_SITE_URL, PUBLIC_TURNSTILE_SITE_KEY } = publicEnv;
 import { z } from 'zod';

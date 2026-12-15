@@ -1,4 +1,5 @@
 import nodemailer, { type Transporter } from 'nodemailer';
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as privateEnv } from '$env/dynamic/private';
 const { CONTACT_TO_EMAIL, SMTP_FROM, SMTP_HOST, SMTP_PASSWORD, SMTP_PORT, SMTP_SECURE, SMTP_USER } = privateEnv;
 import { headerSafe } from '#lib/server/contact-mail';

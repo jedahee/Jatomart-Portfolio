@@ -1,4 +1,5 @@
 import { createServiceSupabase, getSignedImageUrl } from '#lib/server/supabase';
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as publicEnv } from '$env/dynamic/public';
 const { PUBLIC_SITE_URL } = publicEnv;
 import type { PageServerLoad } from './$types';

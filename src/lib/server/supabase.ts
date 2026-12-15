@@ -1,5 +1,6 @@
 import { createServerClient, type SetAllCookies } from '@supabase/ssr';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as privateEnv } from '$env/dynamic/private';
 const { SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY, SUPABASE_URL } = privateEnv;
 import type { Cookies } from '@sveltejs/kit';

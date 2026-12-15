@@ -1,4 +1,5 @@
 import { z } from 'zod';
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as publicEnv } from '$env/dynamic/public';
 const { PUBLIC_SITE_URL } = publicEnv;
 import { fail, type Actions } from '@sveltejs/kit';

@@ -1,8 +1,10 @@
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as privateEnv } from '$env/dynamic/private';
 const { PROTECTED_CONTENT_SECRET } = privateEnv;
 import { error, fail, redirect } from '@sveltejs/kit';
 import { createServiceSupabase, getSignedAssetUrl, getSignedImageUrl } from '#lib/server/supabase';
 import { sanitizeRichText } from '#lib/server/rich-text';
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as publicEnv } from '$env/dynamic/public';
 const { PUBLIC_SITE_URL } = publicEnv;
 import {

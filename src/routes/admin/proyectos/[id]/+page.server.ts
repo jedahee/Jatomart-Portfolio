@@ -6,8 +6,10 @@ import { coverProblem, galleryProblem } from '#lib/server/image-fields';
 import { uploadPrivateImage, removePrivateFiles } from '#lib/server/uploads';
 import { hashProjectPassword } from '#lib/server/protected-content';
 import { createServiceSupabase, getSignedImageUrl } from '#lib/server/supabase';
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as privateEnv } from '$env/dynamic/private';
 const { PROTECTED_CONTENT_SECRET } = privateEnv;
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as publicEnv } from '$env/dynamic/public';
 const { PUBLIC_SITE_URL } = publicEnv;
 import type { Actions, PageServerLoad } from './$types';

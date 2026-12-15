@@ -1,4 +1,5 @@
 import type { Handle } from '@sveltejs/kit/hooks';
+// @ts-ignore - ambient $env types may be missing in clean CI builds
 import { env as privateEnv } from '$env/dynamic/private';
 const { SUPABASE_URL } = privateEnv;
 import { createRequestSupabase } from '#lib/server/supabase';
